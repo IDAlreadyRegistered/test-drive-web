@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "path": "**/*.{vue,ts}",
+      "rule": "按AGENTS与前端Spec检查类型/模板、Cookie和CSRF、角色与服务端数据边界、UUID重试、会话/草稿隔离、异步迟到响应、加载失败反馈、移动表单及方法字段注释。不把前端守卫当后端授权，不凭构建通过宣称联调或单测通过。",
+      "merge_system_rule": true
+    },
+    {
+      "path": "**/*.md",
+      "rule": "核对本仓职责、相对链接、契约来源、技能路由与真实验证结果；不得依赖相邻后端源码目录，不将本地自编技能冒称官方。",
+      "merge_system_rule": true
+    },
+    {
+      "path": "**/*.json",
+      "rule": "核对配置语法、锁文件兼容和敏感信息，不能绕过每轮review门槛。",
+      "merge_system_rule": true
+    }
+  ]
+}
