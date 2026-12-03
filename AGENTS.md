@@ -27,4 +27,6 @@
 
 ## 验证与交付
 
+AGENTS.md、项目skills与Spec（含plan/tasks）只描述最终规则、目标设计、交付项和验收条件，不记录修改经过、提交历史、执行状态或测试次数。实际测试与审核结果分别写docs/verification.md和docs/reviews/。
+
 按实际修改执行npm run build、相关浏览器流程及git diff --check；纯文档只查链接/事实/格式。测试与联调结果写docs/verification.md，未执行项如实列出。打包排除凭据、运行数据、node_modules、dist和.git。不得复制用户个人记忆为项目skill，不改全局技能。
